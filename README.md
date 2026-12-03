@@ -55,7 +55,7 @@
 | Proje | Açıklama | Durum / Başarı |
 |-------|----------|----------------|
 | **Congremy** — Kongre & Bildiri Platformu | React + REST API + PostgreSQL; kongre süreçlerini otomatikleştiren canlı web ürünü ([congremy.com](https://congremy.com)) | 🚀 Geliştirme aşamasında |
-| **Hibrit Maden Keşif Uygulaması** | Spektral analiz + Random Forest; NDVI/EVI/SAVI ile %84,8 doğruluk | ⛏️ TEKNOFEST 2026 (yarışıyor) |
+| **Hibrit Maden Keşif Uygulaması** | Spektral analiz + Random Forest; NDVI/EVI/SAVI ile %84,8 doğruluk | ⛏️ TEKNOFEST 2026 (Finalist) |
 | **Yapay Zekâ Destekli URL Güvenlik Uygulaması** | Flutter + Python + OCR; Random Forest ile %98 doğruluk | 🥉 TEKNOFEST 2024 Türkiye 3.'lüğü |
 | **İngilizce Kelimelerimi Öğreniyorum** | Unity + C#; aralıklı tekrar tabanlı eğitici oyun | 🥈 TEKNOFEST 2023 Türkiye 2.'liği |
 | **Engelsiz Yarınlar Platformu (Yades)** | Firebase + YZ tabanlı eşleştirme algoritması | 🏅 TEKNOFEST 2025 Finalist |
