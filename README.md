@@ -25,7 +25,6 @@
 - 💡 Mobil & web geliştirme, **yapay zekâ / makine öğrenmesi** ve veri analizi üzerine çalışıyorum.
 - 🏆 **TEKNOFEST**'te Türkiye **2.'liği** ve **3.'lüğü**, ayrıca 2 finalistlik elde ettim.
 - 👨‍✈️ Birden fazla projede **takım kaptanlığı** yaptım; fikirden ürüne uçtan uca süreç yönettim.
-- 🌱 Şu an: **Congremy** adlı kongre/bildiri yönetim platformunu geliştiriyor, TEKNOFEST 2026 Maden Teknolojileri'nde yarışıyorum.
 - 🌐 Portfolyo: **https://emre-tellioglu.github.io/**
 - 📫 Bana ulaş: **tellioglux@gmail.com**
 
